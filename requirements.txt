@@ -1,0 +1,14 @@
+# speculative-decode-bench
+# Core simulation runs on Python stdlib only.
+# Optional integrations for real model backends:
+
+# --- HuggingFace backend (optional) ---
+# transformers>=4.40.0
+# torch>=2.3.0
+# accelerate>=0.29.0
+
+# --- Ollama backend (optional) ---
+# ollama>=0.2.0
+
+# --- Dev / testing ---
+pytest>=7.4.0
